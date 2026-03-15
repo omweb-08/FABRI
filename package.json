@@ -1,25 +1,33 @@
 {
-  "name": "fabritech-website",
-  "version": "1.0.0",
-  "description": "FabriTech - Fabrication & Shutters website with admin and email notifications",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
+  "author": "Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me)",
+  "name": "minimatch",
+  "description": "a glob matcher in javascript",
+  "version": "3.1.2",
+  "publishConfig": {
+    "tag": "v3-legacy"
   },
-  "author": "FabriTech",
-  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/minimatch.git"
+  },
+  "main": "minimatch.js",
+  "scripts": {
+    "test": "tap",
+    "preversion": "npm test",
+    "postversion": "npm publish",
+    "postpublish": "git push origin --all; git push origin --tags"
+  },
+  "engines": {
+    "node": "*"
+  },
   "dependencies": {
-    "body-parser": "^1.20.3",
-    "cors": "^2.8.5",
-    "dotenv": "^16.6.1",
-    "express": "^4.21.2",
-    "express-session": "^1.18.2",
-    "mongoose": "^7.8.7",
-    "nodemailer": "^7.0.13",
-    "twilio": "^5.12.0"
+    "brace-expansion": "^1.1.7"
   },
   "devDependencies": {
-    "nodemon": "^3.1.11"
-  }
+    "tap": "^15.1.6"
+  },
+  "license": "ISC",
+  "files": [
+    "minimatch.js"
+  ]
 }
